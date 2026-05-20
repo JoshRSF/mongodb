@@ -1,0 +1,120 @@
+[{
+  "_id": {
+    "$oid": "6a0c792d3be9989efc303b1d"
+  },
+  "name": "Charmander",
+  "type": "Fire",
+  "height": "0.6m",
+  "weight": " 6kg",
+  "colour": "Orange"
+},
+{
+  "_id": {
+    "$oid": "6a0c792d3be9989efc303b1e"
+  },
+  "name": "Bulbasaur",
+  "type": "Grass",
+  "height": "0.3m",
+  "weight": " 9kg",
+  "colour": "Green"
+},
+{
+  "_id": {
+    "$oid": "6a0c792d3be9989efc303b1f"
+  },
+  "name": "Squirtle",
+  "type": "Water",
+  "height": "0.5m",
+  "weight": " 9kg",
+  "colour": "Blue"
+},
+{
+  "_id": {
+    "$oid": "6a0c792d3be9989efc303b20"
+  },
+  "name": "Pikachu",
+  "type": "Electrice",
+  "height": "0.6m",
+  "weight": " 6kg",
+  "colour": "Yellow"
+},
+{
+  "_id": {
+    "$oid": "6a0c792d3be9989efc303b21"
+  },
+  "name": "Weedle",
+  "type": "Poison",
+  "height": "0.4m",
+  "weight": " 3kg",
+  "colour": "Beige"
+},
+{
+  "_id": {
+    "$oid": "6a0c792d3be9989efc303b22"
+  },
+  "name": "Caterpie",
+  "type": "Bug",
+  "height": "0.3m",
+  "weight": " 3kg",
+  "colour": "Green"
+},
+{
+  "_id": {
+    "$oid": "6a0c792d3be9989efc303b23"
+  },
+  "name": "Magikarp",
+  "type": "Water",
+  "height": "0.5m",
+  "weight": " 4kg",
+  "colour": "Orange"
+},
+{
+  "_id": {
+    "$oid": "6a0c792d3be9989efc303b24"
+  },
+  "name": "Geodude",
+  "type": "Rock",
+  "height": "0.2m",
+  "weight": " 10kg",
+  "colour": "Grey"
+},
+{
+  "_id": {
+    "$oid": "6a0c792d3be9989efc303b25"
+  },
+  "name": "Onix",
+  "type": "Rock",
+  "height": "8m",
+  "weight": " 210kg",
+  "colour": "Grey"
+},
+{
+  "_id": {
+    "$oid": "6a0c792d3be9989efc303b26"
+  },
+  "name": "Snorlax",
+  "type": "Normal",
+  "height": "2.5m",
+  "weight": " 250kg",
+  "colour": "Black"
+},
+{
+  "_id": {
+    "$oid": "6a0c792d3be9989efc303b27"
+  },
+  "name": "Magikarp",
+  "type": "Water",
+  "height": "0.5m",
+  "weight": " 4kg",
+  "colour": "Orange"
+},
+{
+  "_id": {
+    "$oid": "6a0c792d3be9989efc303b28"
+  },
+  "name": "Mew",
+  "type": "Psychic",
+  "height": "0.6m",
+  "weight": " 20kg",
+  "colour": "Pink"
+}]
